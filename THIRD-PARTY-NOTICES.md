@@ -1,6 +1,6 @@
 # Third-party components
 
-DCF v0.4.0 uses system software and a separately downloaded container
+DCF v0.4.1 uses system software and a separately downloaded container
 image. The DCF reader license applies only to original DCF materials.
 The reader archives do not include an Ubuntu disk, operating system
 packages, Podman binaries or the Python image layers.

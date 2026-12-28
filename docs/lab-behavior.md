@@ -1,6 +1,6 @@
 # What actually breaks in the lab?
 
-Volume 1 / DCF 0.4.0 / [Case workflow](case-workflow.md) / [Technical reference](technical-reference.md)
+Volume 1 / DCF 0.4.1 / [Case workflow](case-workflow.md) / [Technical reference](technical-reference.md)
 
 The warehouse and its customers are fictional. The operating system objects are real. Starting a case creates a deliberately faulty state on demand. Sometimes a request fails. Sometimes everything opens normally and the data, access policy or storage allocation is wrong. The program does not wait for an unpredictable breakdown.
 
@@ -213,7 +213,7 @@ The collector exists but has stopped making progress. Identify the existing proc
 ```bash
 cat collector.pid
 cat /proc/1/task/1/children
-grep -E '^(Name|State|PPid):' /proc/$(cat collector.pid)/status
+grep -E '^(Name|State|PPid):' /proc/[0-9]*/status
 ```
 
 **Prove recovery.** Compare the saved PID with the supervisor's single child. Expect state S or R after recovery. If identity is ambiguous, stop and reset the lab. Never signal a PID copied from a screenshot.

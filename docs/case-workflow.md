@@ -1,6 +1,6 @@
 # How to work a Linux case
 
-Volume 1 · DCF 0.4.0 · [Installation](install.md) · [Technical reference](technical-reference.md)
+Volume 1 · DCF 0.4.1 · [Installation](install.md) · [Technical reference](technical-reference.md)
 
 Your job is to restore the reported behavior and preserve everything the incident says must survive. Before changing anything, write down the symptom, one possible cause and one observation that would rule it out. Keep notes outside the workspace. There is no timer.
 

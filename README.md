@@ -4,7 +4,7 @@ Practice 15 Linux incidents at your own pace. The first setup downloads dependen
 
 ## Choose a download
 
-Open [release v0.4.0](https://github.com/miedzinskijakub/devops-case-files-downloads/releases/tag/v0.4.0). Choose the Reader Kit ZIP for the guides and installer together, or the tar.gz and matching .sha256 file if you already have the guides. Skip the automatically generated source archives.
+Open [release v0.4.1](https://github.com/miedzinskijakub/devops-case-files-downloads/releases/tag/v0.4.1). Choose the Reader Kit ZIP for the guides and installer together, or the tar.gz and matching .sha256 file if you already have the guides. Skip the automatically generated source archives.
 
 ## Start safely
 

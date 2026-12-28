@@ -1,6 +1,6 @@
 # DCF technical reference
 
-Volume 1 / 0.4.0 / [Case workflow](case-workflow.md) / [Installation](install.md)
+Volume 1 / 0.4.1 / [Case workflow](case-workflow.md) / [Installation](install.md)
 
 ## Operating boundary
 
@@ -65,7 +65,7 @@ For `dcf verify`, exit code 0 means the checks passed, 1 means at least one chec
 | --- | --- |
 | `/etc/dcf-disposable` | Authorization bound to this machine and operator. Never create it by hand. |
 | `~/.local/bin/dcf` | Installed launcher. Check with `command -v dcf`. |
-| `~/.local/share/dcf-0.4.0/` | Installed release with `SHA256SUMS` and local image receipt `.dcf-install`. |
+| `~/.local/share/dcf-0.4.1/` | Installed release with `SHA256SUMS` and local image receipt `.dcf-install`. |
 | `~/.dcf-active.json` | Session state used for resuming and ownership checks. |
 | `.dcf-owner` inside the workspace | Links the workspace to its run. Preserve it. |
 | `~/.dcf-progress-v1.json` | Completion IDs saved by atomic replacement. May be absent before first success. |

@@ -1,4 +1,4 @@
-# DevOps Case Files 0.4.0 · Reader setup
+# DevOps Case Files 0.4.1 · Reader setup
 
 ## Install once in a dedicated Ubuntu Server VM
 
@@ -23,16 +23,16 @@ least 65536 subordinate UIDs and GIDs for rootless containers. Do not
 edit account files to bypass a failed check. Use a new standard guest.
 
 Allow internet access during provisioning. Download the reader archive
-and its matching .sha256 file from the edition's download page into one
+and its matching .sha256 file from the GitHub release for your exact version into one
 directory inside Ubuntu. Compare the digest with a trusted publisher
 record. A checksum stored beside an archive alone cannot prove its origin.
 In that directory run this block. Each step requires the previous one
 to succeed. Use a new directory if the archive has already been extracted.
 
 ```bash
-sha256sum -c dcf-0.4.0.tar.gz.sha256 &&
-tar -xzf dcf-0.4.0.tar.gz &&
-cd dcf-0.4.0 &&
+sha256sum -c dcf-0.4.1.tar.gz.sha256 &&
+tar -xzf dcf-0.4.1.tar.gz &&
+cd dcf-0.4.1 &&
 ./install.sh
 ```
 
@@ -72,7 +72,7 @@ dcf list
 dcf info DCF-LIN-001
 ```
 
-Expect ~/.local/bin/dcf and version 0.4.0. Ubuntu's standard login profile adds ~/.local/bin on the next login. If a custom profile omits it, use the absolute launcher path or add the export above to your own profile. The installed files live in ~/.local/share/dcf-0.4.0. Read the English manuscripts under books/volume-01/exercises there.
+Expect ~/.local/bin/dcf and version 0.4.1. Ubuntu's standard login profile adds ~/.local/bin on the next login. If a custom profile omits it, use the absolute launcher path or add the export above to your own profile. The installed files live in ~/.local/share/dcf-0.4.1. Read the English manuscripts under books/volume-01/exercises there.
 
 Start only one case at a time. Read books/volume-01/foundations.md before your first case. Enter dcf shell for case 002 and cases 005 through 015. Cases 001, 003 and 004 run directly in the disposable guest. Exit the container before verification. Stop a case with dcf stop --yes after saving notes elsewhere. The command discards case changes.
 
@@ -113,7 +113,7 @@ verify the new archive and run its --check before removing the old version.
 Keep the extracted installer for each version. Save your notes outside the
 workspace, check `dcf status` and stop any active case with `dcf stop --yes`.
 Run `./install.sh --uninstall` from the old version's extracted directory.
-Then follow the first installation steps for 0.4.0. Use `./install.sh --offline`
+Then follow the first installation steps for 0.4.1. Use `./install.sh --offline`
 if all prerequisites are cached. Run `hash -r` and confirm `dcf --version`.
 If the installer reports an existing command, check its origin before proceeding.
 Never delete an unfamiliar launcher.
