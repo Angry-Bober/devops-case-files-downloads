@@ -1,0 +1,91 @@
+DevOps Case Files License v1.0
+Copyright © 2026 Jakub Miedziński
+All rights reserved except as granted below.
+
+1. Scope
+
+Jakub Miedziński grants this license to individual learners. It covers the
+original DCF engine, installer, incident definitions, exercises, sample data
+and reader documentation distributed with this license or expressly identified
+as covered on the official release page. Together these are the Materials.
+This includes the Volume 1 release 0.4.0 identified in RELEASE-SCOPE.md.
+
+The separately published book, cover, instructor solutions, private tests,
+authoring tools and unpublished materials are excluded. Exercise text and
+other excerpts supplied in the reader package remain covered as part of
+that package. Third-party components keep their own terms.
+
+2. Free individual learning
+
+You receive a worldwide, non-exclusive, royalty-free license for an
+indefinite term to download, store, install, load, display, run and make
+private copies of the Materials for your own self-directed learning.
+You may print personal study copies of the reader guides, make backups,
+and modify, translate or adapt your copies privately for that purpose.
+You may use multiple devices and virtual machines that you control.
+Keep the copyright and license notices with your copies.
+
+No book purchase, account, subscription or activation is required. You may
+prepare for interviews, qualifications and paid work. Learning a skill
+and later using it professionally is allowed. A teacher may evaluate the
+Materials privately before requesting classroom permission.
+
+3. Sharing, reviews and independent work
+
+You may share links to official downloads. You may reproduce and publicly
+display brief excerpts, screenshots and short demonstrations in reviews,
+including monetized reviews, with credit to DevOps Case Files and Jakub
+Miedziński and a link to the official project. This permission covers
+commentary and demonstrations that do not substitute for the Materials.
+
+You retain your rights in your original notes, explanations and code.
+You may share independently written solutions and ordinary Linux commands.
+This license does not claim ownership of ideas, facts, skills, methods,
+standard commands or independently developed software.
+
+4. Separate permission
+
+Except as permitted above or by law, obtain prior written permission
+from the rights holder before doing any of the following.
+
+- Sell, rent, sublicense, circulate, mirror, upload or otherwise distribute
+  copies of the Materials, including modified or translated copies.
+- Use the Materials to deliver a course, class, bootcamp, workshop or
+  organized training, whether paid or free, including internal staff training.
+- Deploy copies for an organization or provide shared or hosted access
+  to the Materials as a service.
+- Incorporate protected code, exercises or assets into another distributed
+  product, including a competing platform.
+
+A link in a reading list is allowed. An instructor assigning DCF exercises
+as part of a class needs permission. No trademark license or endorsement
+is implied. For permissions, see the official project page below.
+
+5. Existing rights and platforms
+
+Nothing here restricts rights under applicable law, including applicable
+rights of quotation, criticism, teaching, accessibility, exhaustion,
+necessary backup, observation, testing, error correction or decompilation
+for interoperability under the conditions provided by law. Mandatory
+consumer protections remain in effect. GitHub users retain the rights
+granted by the GitHub Terms of Service, including viewing and forking
+public repository content within the service. Separate grants remain valid.
+
+6. Duration and responsibility
+
+This license applies to the version you received. New terms for future
+releases do not automatically replace it. If you materially breach these
+terms and do not remedy the breach within 30 days after written notice,
+the rights holder may terminate this grant by written notice, subject to
+applicable law. You must then stop relying on this grant. Independent
+statutory rights remain unaffected.
+
+The labs deliberately create faults. Use a dedicated disposable virtual
+machine without personal data, shared folders or production services.
+Reset and cleanup may discard your work. Keep independent backups.
+The Materials are provided as available, without a promise of uninterrupted
+operation or employment outcomes. No warranty, remedy or liability is
+excluded where applicable law does not allow that exclusion.
+
+Official project
+https://github.com/miedzinskijakub/devops-case-files-downloads
