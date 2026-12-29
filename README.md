@@ -4,7 +4,7 @@ Practice 15 Linux incidents at your own pace. The first setup downloads dependen
 
 ## Choose a download
 
-Open [release v0.4.1](https://github.com/miedzinskijakub/devops-case-files-downloads/releases/tag/v0.4.1). Choose the Reader Kit ZIP for the guides and installer together, or the tar.gz and matching .sha256 file if you already have the guides. Skip the automatically generated source archives.
+Open [release v0.4.1](https://github.com/Angry-Bober/devops-case-files-downloads/releases/tag/v0.4.1). Choose the DCF-Volume-1-Reader-Kit-v0.4.1-docs-r2.zip file for the guides and installer together, or the tar.gz and matching .sha256 file if you already have the guides. Skip the automatically generated source archives.
 
 ## Start safely
 
@@ -14,7 +14,7 @@ Use a dedicated, disposable Ubuntu Server 26.04 LTS x86-64 VM. Recommended for W
 - [Qualified platforms and safety boundary](docs/compatibility.md)
 - [Installation on the Ubuntu guest](docs/install.md)
 
-The exact v0.4.1 release passed 99 automated integration tests and both offline acceptance phases on KVM and on Windows VirtualBox 7.2.6. WSL2, native Linux and nested containers are not supported. VMware and Linux-hosted VirtualBox are outside the qualified scope. The online guides are updated separately from the immutable v0.4.1 downloads.
+The exact v0.4.1 release passed 99 automated integration tests and both offline acceptance phases on KVM and on Windows VirtualBox 7.2.6. WSL2, native Linux and nested containers are not supported. VMware and Linux-hosted VirtualBox are outside the qualified scope. The docs-r2 Reader Kit includes the updated guides. The original LICENSE is retained verbatim; its historical project link is superseded for downloads by the Angry-Bober release URL above. The v0.4.1 installer and original Reader Kit remain unchanged.
 
 1. Extract the Reader Kit ZIP if selected. Transfer the tar.gz and .sha256 files to the guest.
 2. Follow [installation and checksums](docs/install.md) from the Ubuntu console. Run the installer as the ordinary user.

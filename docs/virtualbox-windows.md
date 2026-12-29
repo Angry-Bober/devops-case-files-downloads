@@ -33,17 +33,16 @@ not disposable, stop here.
 
 ## 2. Obtain the exact reader package
 
-Open the [v0.4.1 release](https://github.com/miedzinskijakub/devops-case-files-downloads/releases/tag/v0.4.1).
-Download the Reader Kit ZIP and matching ZIP checksum on Windows.
+Open the [v0.4.1 release](https://github.com/Angry-Bober/devops-case-files-downloads/releases/tag/v0.4.1).
+Download DCF-Volume-1-Reader-Kit-v0.4.1-docs-r2.zip and its matching .sha256 file on Windows.
 
-Compare the ZIP SHA-256 with this publisher digest (PowerShell):
+Calculate the ZIP SHA-256 (PowerShell):
 
 ```powershell
-Get-FileHash .\DCF-Volume-1-Reader-Kit-v0.4.1.zip -Algorithm SHA256
+Get-FileHash .\DCF-Volume-1-Reader-Kit-v0.4.1-docs-r2.zip -Algorithm SHA256
 ```
 
-Expected SHA-256 (case-insensitive):
-`4fc87d1a5e329ff54208163fba489ae05f4c3a1d965ae448a1510c2fd225c1eb`.
+Compare the result (case-insensitive) with the digest in the release sidecar and in the printed book. Stop if either comparison fails.
 
 Extract the ZIP using Windows Explorer. Read the license and keep it
 alongside the package. Locate these two files inside the extracted ZIP:

@@ -1,6 +1,6 @@
 # Supported environments — Volume 1 (DCF 0.4.1)
 
-Last updated: 29 December 2026. This is a documentation update only. The released archives, all fifteen lab IDs, ordering and verification rules remain unchanged.
+Last updated: 29 December 2026. This is a documentation update only. The installer, all fifteen lab IDs, ordering and verification rules remain unchanged. The docs-r2 ZIP is a new documentation wrapper, not a new qualified runtime.
 
 | Environment | Status for this release |
 | --- | --- |
@@ -12,7 +12,7 @@ Last updated: 29 December 2026. This is a documentation update only. The release
 
 ## What has been tested
 
-The v0.4.1 Reader Kit and installer were tested in dedicated Ubuntu guests.
+The original v0.4.1 Reader Kit and installer were tested in dedicated Ubuntu guests.
 Both KVM and Windows VirtualBox passed 99 integration tests (no skips),
 all 15 cases in teaching order, initial failure and corrected state,
 repeated verification, reset, cleanup, completion history, disconnected
