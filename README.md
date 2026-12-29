@@ -8,7 +8,13 @@ Open [release v0.4.1](https://github.com/miedzinskijakub/devops-case-files-downl
 
 ## Start safely
 
-Use a dedicated, disposable Ubuntu Server 26.04 LTS x86-64 VM. Start with 2 vCPUs, 2 GiB RAM and 20 GiB disk. Use a standard Ubuntu installation and an ordinary account. Keep personal files and shared folders out. The tested guest used KVM. No certification is claimed for other providers.
+Use a dedicated, disposable Ubuntu Server 26.04 LTS x86-64 VM. Recommended for Windows: VirtualBox. On Linux, use KVM/QEMU with KVM acceleration; a Proxmox KVM guest is also suitable. Start with 2 vCPUs, 4 GiB RAM and a 20 GiB virtual disk. Use a standard Ubuntu installation and an ordinary account. Keep personal files and shared folders out.
+
+- [Windows / VirtualBox: beginner setup from scratch](docs/virtualbox-windows.md)
+- [Qualified platforms and safety boundary](docs/compatibility.md)
+- [Installation on the Ubuntu guest](docs/install.md)
+
+The exact v0.4.1 release passed 99 automated integration tests and both offline acceptance phases on KVM and on Windows VirtualBox 7.2.6. WSL2, native Linux and nested containers are not supported. VMware and Linux-hosted VirtualBox are outside the qualified scope. The online guides are updated separately from the immutable v0.4.1 downloads.
 
 1. Extract the Reader Kit ZIP if selected. Transfer the tar.gz and .sha256 files to the guest.
 2. Follow [installation and checksums](docs/install.md) from the Ubuntu console. Run the installer as the ordinary user.

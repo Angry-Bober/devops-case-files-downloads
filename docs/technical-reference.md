@@ -4,7 +4,7 @@ Volume 1 / 0.4.1 / [Case workflow](case-workflow.md) / [Installation](install.md
 
 ## Operating boundary
 
-Use one ordinary account on a dedicated, disposable Ubuntu Server 26.04 x86-64 VM. Start with 2 vCPUs, 2 GiB RAM and a 20 GiB disk. Use a standard Ubuntu installation with Bash, systemd and Python 3.11 or later. Keep a clean VM snapshot. Proxmox is an author test environment. Readers do not need it.
+Use one ordinary account on a dedicated, disposable Ubuntu Server 26.04 x86-64 VM. Start with 2 vCPUs, 4 GiB RAM and a 20 GiB disk. Use a standard Ubuntu installation with Bash, systemd and Python 3.11 or later. Keep a clean VM snapshot. Windows VirtualBox 7.2.6 and KVM guests were qualified with v0.4.1; see [compatibility](compatibility.md). Proxmox is optional. Readers do not need a separate physical server.
 
 The environment guard checks virtualization, architecture, distribution and known shared mounts. It rejects physical installations, WSL and nested container environments. Provider recognition is only a prerequisite. Detection alone does not establish support for a particular hypervisor. Never expose personal data, host directories or a host container socket. A VM check cannot establish that the guest contains no valuable data.
 

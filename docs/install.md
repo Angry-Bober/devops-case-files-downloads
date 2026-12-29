@@ -5,7 +5,9 @@
 Use a disposable Ubuntu Server 26.04 LTS x86-64 virtual machine. A VM
 is a separate computer running inside your computer. Use a standard
 installation with a local user, system Python 3.11+, Bash and systemd.
-Start with 2 virtual CPUs, 2 GiB RAM and a 20 GiB virtual disk. Reserve at
+For Windows, follow [the VirtualBox setup guide](virtualbox-windows.md).
+For Linux, use a dedicated KVM guest; see [qualified platforms](compatibility.md).
+Start with 2 virtual CPUs, 4 GiB RAM and a 20 GiB virtual disk. Reserve at
 least 1 GiB usable RAM and 1 GiB free in your home filesystem. Packages
 also need free space on the system disk.
 
@@ -13,7 +15,11 @@ An existing guest is suitable only if it can be discarded in full. Keep
 personal data, host folders, clipboard sharing, external devices and
 runtime sockets out of it. Never install on a physical host, a shared
 server, WSL or a container. Do not mix the package with a preinstalled
-appliance. Save a clean VM snapshot before setup.
+appliance. Save a clean VM snapshot before setup. WSL2 and physical Linux
+are not supported. The Windows VirtualBox qualification was performed on
+VirtualBox 7.2.6, Ubuntu Server 26.04.1 x86-64, with 4 GiB RAM assigned.
+The online guide supersedes older platform wording in the immutable
+release archive without changing its installation commands.
 
 ## First installation
 
